@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/TELEGRAM-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
   <a href="mailto:smarkov25@mail.ru">
-    <img src="https://img.shields.io/badge/MAIL-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/MAIL-D14836?style=flat&logo=mail&logoColor=white" alt="Mail"/>
   </a>
 
 </div>
