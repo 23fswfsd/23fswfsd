@@ -3,8 +3,6 @@
 <div align="center">
 
   <!-- Бейджи соцсетей и статистики (используется сервис shields.io) -->
-  <img src="https://img.shields.io/badge/PROFILE_VIEWS-2,167-2ea44f?style=flat&logo=github&logoColor=white" alt="Profile Views"/>
-  <a href="https://vk.ru/anlxck">
     <img src="https://img.shields.io/badge/VKONTAKTE-0077FF?style=flat&logo=vk&logoColor=white" alt="VKontakte"/>
   </a>
   <a href="https://t.me/anlxck">
